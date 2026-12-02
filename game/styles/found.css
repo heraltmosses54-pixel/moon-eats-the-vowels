@@ -1,0 +1,8 @@
+.found-row { display: grid; grid-template-columns: 1fr auto auto; gap: 12px;
+  padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,.1);
+  align-items: baseline; }
+.found-row strong { letter-spacing: .08em; }
+.found-row span { color: #b9b2d9; }
+.found-row b { color: #8ff0b3; }
+.found-total { display: flex; justify-content: space-between; padding-top: 10px;
+  font-size: 19px; }

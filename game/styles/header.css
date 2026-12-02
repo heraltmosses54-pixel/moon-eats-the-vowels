@@ -1,0 +1,20 @@
+.header { display: grid; grid-template-columns: 1fr repeat(4, 118px);
+  gap: 10px; align-items: stretch; padding: 12px 16px; }
+.brand { display: flex; gap: 14px; align-items: center; }
+.moon-badge { width: 58px; height: 58px; display: grid; place-items: center;
+  font-size: 38px; color: #2a1c5e; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fffbe8, #f6d67c 68%, #d9a441);
+  box-shadow: 0 8px 18px rgba(0,0,0,.4), inset -8px -6px 0 rgba(146,96,20,.35); }
+.brand h1 { margin: 0; font-size: 31px; letter-spacing: .05em; line-height: 1; }
+.brand p { margin: 5px 0 0; color: #cfc7f5; font-size: 16px; }
+.stat { text-align: center; border-left: 1px solid rgba(255,255,255,.16);
+  display: grid; align-content: center; gap: 1px; }
+.stat span { font-size: 12px; letter-spacing: .16em; color: #9fe8ff; }
+.stat strong { font-size: 27px; line-height: 1.05; }
+.stat small { color: #b9b2d9; }
+.stat.lives strong { color: #ff8fab; letter-spacing: .12em; }
+.category-strip { display: flex; align-items: center; gap: 8px; padding: 8px 12px; }
+.category-strip span { padding: 5px 12px; border-radius: 999px;
+  background: rgba(255,255,255,.08); color: #cfc7f5; }
+.category-strip span.active { background: #f6d67c; color: #2a1c5e; font-weight: 700; }
+.category-strip b { margin-left: auto; color: #ffe8a8; }

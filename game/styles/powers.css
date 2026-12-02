@@ -1,0 +1,8 @@
+.powers { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.power { text-align: left; border: 1px solid rgba(159,232,255,.35);
+  border-radius: 14px; padding: 10px 12px; color: #f4f0ff;
+  background: linear-gradient(165deg, rgba(64,52,140,.9), rgba(28,34,84,.9));
+  box-shadow: 0 6px 14px rgba(0,0,0,.3), inset 0 1px 0 rgba(255,255,255,.16); }
+.power strong { display: block; font-size: 17px; }
+.power span { color: #b9b2d9; font-size: 14px; }
+.power:hover:not(:disabled) { border-color: #ffe8a8; }

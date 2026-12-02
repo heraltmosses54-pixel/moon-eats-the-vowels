@@ -1,0 +1,8 @@
+@media (max-width: 900px) {
+  .board, .howto-wrap, .results-wrap { grid-template-columns: 1fr; }
+  .header { grid-template-columns: 1fr 1fr; }
+  .brand { grid-column: 1 / -1; }
+  .tiles { grid-template-columns: repeat(5, 1fr); }
+  .tile { height: 72px; } .tile span { font-size: 32px; }
+  .category-strip { flex-wrap: wrap; }
+}

@@ -1,0 +1,15 @@
+.results-wrap { display: grid; grid-template-columns: 1.2fr .8fr; gap: 10px;
+  align-items: start; }
+.results-panel { text-align: center; padding: 28px; }
+.results-panel h2 { margin: 8px 0 0; font-size: 46px; }
+.result-score { font-size: 84px; font-weight: 800; line-height: 1.05;
+  color: #ffe8a8; text-shadow: 0 6px 24px rgba(246,214,124,.35); }
+.results-panel p { font-size: 19px; color: #cfc7f5; }
+.result-words { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;
+  margin: 18px 0; }
+.result-words span { padding: 7px 12px; border-radius: 999px;
+  background: rgba(255,255,255,.1); letter-spacing: .06em; }
+.result-words b { color: #8ff0b3; }
+.primary { border: 0; border-radius: 999px; padding: 13px 24px;
+  background: linear-gradient(180deg, #ffe8a8, #e0a81c); color: #2a1c5e;
+  font-weight: 800; font-size: 18px; box-shadow: 0 7px 0 #8a5f00; }

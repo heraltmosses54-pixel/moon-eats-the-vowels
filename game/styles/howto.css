@@ -1,0 +1,7 @@
+.howto-wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: 10px;
+  align-items: start; }
+.howto-wrap > div { display: grid; gap: 10px; }
+.howto-panel ol { margin: 0; padding-left: 24px; display: grid; gap: 14px;
+  font-size: 20px; line-height: 1.35; }
+.howto-panel .controls { margin-top: 18px; padding: 12px; border-radius: 12px;
+  background: rgba(159,232,255,.14); color: #c9f4ff; font-size: 17px; }
